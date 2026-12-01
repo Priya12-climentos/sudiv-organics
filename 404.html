@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    // A missing URL can be deeper than the site root (e.g. /sudiv-organics/a/b), so set a base
+    // address first; otherwise the CSS, scripts and links on this page would not be found.
+    if (location.protocol.startsWith("http")) {
+      var base = location.hostname.endsWith("github.io") ? "/" + location.pathname.split("/")[1] + "/" : "/";
+      document.write('<base href="' + base + '">');
+    }
+  </script>
+  <title>Page not found | Sudiv Organics</title>
+  <meta name="description" content="Sorry, we could not find that page. Browse our handmade soaps and natural powders instead.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%BF%3C/text%3E%3C/svg%3E">
+  <meta name="theme-color" content="#2f5d34">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Young+Serif&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main class="notfound">
+    <div class="nf-code" aria-hidden="true">
+      <span>4</span>
+      <svg class="nf-leaf" viewBox="0 0 120 120">
+        <defs>
+          <linearGradient id="nfLeaf" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#e0a024"/>
+            <stop offset="1" stop-color="#2f5d34"/>
+          </linearGradient>
+        </defs>
+        <path d="M14 108C14 52 54 14 106 10C106 66 66 106 14 108Z" fill="url(#nfLeaf)"/>
+        <path d="M14 108L88 34" fill="none" stroke="#fbfcf8" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <span>4</span>
+    </div>
+
+    <h1>This page has wandered off</h1>
+    <p>We could not find what you were looking for. The link may be old or mistyped, but our soaps and powders are right where you left them.</p>
+
+    <div class="nf-actions">
+      <a class="btn" href="index.html#shop">Back to the shop</a>
+      <a class="btn btn-notify" href="index.html">Go to home</a>
+    </div>
+
+    <div class="nf-chips" aria-label="Browse by category">
+      <a href="index.html?cat=Soaps#shop">Soaps</a>
+      <a href="index.html?cat=Powders#shop">Powders</a>
+      <a href="index.html?cat=Leaves#shop">Leaves</a>
+      <a href="orders.html">My orders</a>
+      <a href="contact.html">Contact us</a>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="components.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
