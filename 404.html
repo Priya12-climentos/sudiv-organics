@@ -20,6 +20,19 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Young+Serif&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <style>
+    /* 404 styles live here too, so this page looks right even if style.css on the server is an older copy */
+    .notfound { text-align: center; padding: 4rem 5vw 5rem; min-height: 60vh; }
+    .nf-code { display: flex; justify-content: center; align-items: center; gap: .08em; font-family: "Young Serif", Georgia, serif; font-size: clamp(6rem, 22vw, 12rem); line-height: 1; }
+    .nf-code span { background: linear-gradient(180deg, #e0a024, #2f5d34); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent; -webkit-text-stroke: 1px rgba(47, 93, 52, .35); }
+    .nf-code .nf-leaf { width: .8em; height: .8em; flex: none; transform: rotate(-8deg); filter: drop-shadow(0 8px 14px rgba(31, 63, 36, .25)); }
+    .notfound h1 { font-size: clamp(1.6rem, 4vw, 2.4rem); color: #1f3f24; margin: 1rem 0 .6rem; }
+    .notfound p { max-width: 48ch; margin: 0 auto 1.6rem; color: #5b6657; }
+    .nf-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .8rem; margin-bottom: 1.8rem; }
+    .nf-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; }
+    .nf-chips a { border: 1px solid #2f5d34; color: #2f5d34; text-decoration: none; padding: .4rem 1rem; border-radius: 999px; }
+    .nf-chips a:hover { background: #2f5d34; color: #fff; }
+  </style>
 </head>
 <body>
   <div id="site-header"></div>
@@ -27,7 +40,7 @@
   <main class="notfound">
     <div class="nf-code" aria-hidden="true">
       <span>4</span>
-      <svg class="nf-leaf" viewBox="0 0 120 120">
+      <svg class="nf-leaf" viewBox="0 0 120 120" width="96" height="96">
         <defs>
           <linearGradient id="nfLeaf" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0" stop-color="#e0a024"/>
